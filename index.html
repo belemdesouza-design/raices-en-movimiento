@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raíces en Movimiento — Escuela de Baile Folklórico Boliviano</title>
+  <meta
+    name="description"
+    content="Escuela de baile folklórico boliviano para niños, jóvenes y adultos. Aprende taquirari, cueca y carnavalito con maestros de agrupaciones locales. Primera clase gratis."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Franja decorativa superior inspirada en tejidos bolivianos -->
+  <div class="top-ribbon" aria-hidden="true"></div>
+
+  <!-- Navegación principal -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Raíces en Movimiento - Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="26" height="26" fill="none">
+            <path
+              d="M18 3.5L22.1 12.1L31.5 13.4L24.6 19.9L26.3 29.2L18 24.7L9.7 29.2L11.4 19.9L4.5 13.4L13.9 12.1L18 3.5Z"
+              fill="#FDE000"
+              stroke="#240B7A"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong class="brand-name">Raíces en Movimiento</strong>
+          <small class="brand-sub">Escuela de Baile Folklórico</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#bailes" class="nav-link">Nuestros Bailes</a>
+        <a href="#horarios" class="nav-link">Horarios y Tarifas</a>
+        <a href="#maestros" class="nav-link">Maestros</a>
+        <a href="#carnaval" class="nav-link">Carnaval</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#inscripcion" class="btn btn-primary btn-nav">
+          ¡Clase Gratis! <span aria-hidden="true">✨</span>
+        </a>
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú desplegable móvil -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#bailes" class="mobile-nav-link">Nuestros Bailes</a>
+        <a href="#horarios" class="mobile-nav-link">Horarios y Tarifas</a>
+        <a href="#maestros" class="mobile-nav-link">Maestros</a>
+        <a href="#carnaval" class="mobile-nav-link">Carnaval</a>
+        <a href="#inscripcion" class="btn btn-primary btn-full mobile-nav-link">
+          ¡Clase Gratis! ✨
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero principal -->
+    <section class="hero-section">
+      <div class="hero-confetti" aria-hidden="true">
+        <span class="shape shape-sq shape-1"></span>
+        <span class="shape shape-dot shape-2"></span>
+        <span class="shape shape-sq shape-3"></span>
+        <span class="shape shape-dot shape-4"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            ¡Danza Boliviana para Niños, Jóvenes y Adultos!
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-title-top">Raíces en</span>
+            <span class="hero-title-sticker">Movimiento</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            ¡Aprende a bailar <span class="underline-accent">taquirari, cueca y carnavalito</span> jugando y disfrutando!
+            Clases llenas de alegría con maestros de agrupaciones locales para niños, jóvenes y adultos.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#inscripcion" class="btn btn-primary btn-lg">
+              ¡Quiero mi 1ª Clase Gratis!
+            </a>
+            <a href="#bailes" class="btn btn-secondary btn-lg">
+              Explorar los Bailes
+            </a>
+          </div>
+
+          <div class="hero-quick-cards" aria-label="Datos clave de la escuela">
+            <div class="quick-card">
+              <span class="quick-icon" aria-hidden="true">📅</span>
+              <div>
+                <strong>Lun, Mié y Vie</strong>
+                <small>Días de clase</small>
+              </div>
+            </div>
+            <div class="quick-card">
+              <span class="quick-icon" aria-hidden="true">💛</span>
+              <div>
+                <strong>Bs 150 / mes</strong>
+                <small>Mensualidad</small>
+              </div>
+            </div>
+            <div class="quick-card quick-card-highlight">
+              <span class="quick-icon" aria-hidden="true">🎉</span>
+              <div>
+                <strong>1ª Clase Gratis</strong>
+                <small>Clase de prueba</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-showcase-card">
+            <div class="showcase-top-bar">
+              <span class="showcase-pill showcase-pill-orange">☀️ ¡A bailar se dijo!</span>
+              <span class="showcase-pill showcase-pill-cream">Niños 17:00 • Adultos 19:00</span>
+            </div>
+
+            <div class="showcase-illustration">
+              <!-- Ilustración vectorial de niños bailando con sombrero de saó, pañuelo y vestimenta típica estilizada -->
+              <svg viewBox="0 0 460 360" width="100%" height="100%" role="img" aria-label="Ilustración alegre de niños bailando folklore boliviano con sombrero de saó y pañuelo">
+                <defs>
+                  <linearGradient id="heroWarmBg" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFE9DF" />
+                    <stop offset="100%" stop-color="#FFF4CC" />
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="460" height="360" rx="22" fill="url(#heroWarmBg)" />
+
+                <!-- Sol luminoso de fondo -->
+                <circle cx="230" cy="175" r="108" fill="#FDE000" opacity="0.55" />
+                <circle cx="230" cy="175" r="76" fill="#FDE000" opacity="0.85" />
+
+                <!-- Piso / escenario -->
+                <ellipse cx="230" cy="316" rx="175" ry="18" fill="#F5532C" opacity="0.18" />
+
+                <!-- Cintas y confeti festivo -->
+                <path d="M52 108C70 92 86 116 106 102" stroke="#F5532C" stroke-width="5" stroke-linecap="round" fill="none" />
+                <path d="M352 96C372 84 388 106 410 92" stroke="#F5532C" stroke-width="5" stroke-linecap="round" fill="none" />
+                <circle cx="88" cy="148" r="6" fill="#F5532C" />
+                <circle cx="384" cy="142" r="6" fill="#F5532C" />
+                <rect x="180" y="54" width="10" height="10" rx="2" transform="rotate(24 180 54)" fill="#240B7A" />
+                <rect x="292" y="64" width="10" height="10" rx="2" transform="rotate(-18 292 64)" fill="#F5532C" />
+
+                <!-- NIÑA BAILANDO (izquierda) con trenzas, falda típica y pañuelo -->
+                <g transform="translate(88, 92)">
+                  <!-- Pañuelo blanco en mano izquierda -->
+                  <path d="M10 82C-10 66 -8 42 12 46C22 48 24 64 16 78Z" fill="#FFFDF4" stroke="#240B7A" stroke-width="3" stroke-linejoin="round" />
+                  <!-- Brazo izquierdo levantado -->
+                  <path d="M36 108C20 96 14 88 14 78" stroke="#F6B98E" stroke-width="11" stroke-linecap="round" fill="none" />
+                  <path d="M36 108C20 96 14 88 14 78" stroke="#240B7A" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.25" />
+                  <!-- Brazo derecho sosteniendo la falda -->
+                  <path d="M78 112C94 126 102 142 94 154" stroke="#F6B98E" stroke-width="11" stroke-linecap="round" fill="none" />
+
+                  <!-- Trenzas -->
+                  <circle cx="32" cy="64" r="9" fill="#240B7A" />
+                  <circle cx="28" cy="80" r="7" fill="#240B7A" />
+                  <circle cx="82" cy="64" r="9" fill="#240B7A" />
+                  <circle cx="86" cy="80" r="7" fill="#240B7A" />
+                  <circle cx="27" cy="89" r="4" fill="#F5532C" />
+                  <circle cx="87" cy="89" r="4" fill="#F5532C" />
+
+                  <!-- Piernas -->
+                  <path d="M46 184L40 214" stroke="#F6B98E" stroke-width="11" stroke-linecap="round" />
+                  <path d="M72 184L82 212" stroke="#F6B98E" stroke-width="11" stroke-linecap="round" />
+                  <!-- Zapatitos -->
+                  <ellipse cx="37" cy="218" rx="11" ry="6" fill="#240B7A" />
+                  <ellipse cx="85" cy="216" rx="11" ry="6" fill="#240B7A" />
+
+                  <!-- Falda amplia con franja festiva -->
+                  <path d="M36 132L78 132L104 188C84 196 30 196 12 188Z" fill="#FFFDF4" stroke="#240B7A" stroke-width="3.2" stroke-linejoin="round" />
+                  <path d="M18 175C42 182 74 182 98 175L102 185C76 193 40 193 14 185Z" fill="#F5532C" />
+                  <path d="M22 167C44 173 72 173 94 167" stroke="#FDE000" stroke-width="5" stroke-linecap="round" />
+
+                  <!-- Blusa -->
+                  <path d="M35 96C35 88 79 88 79 96L82 134L32 134Z" fill="#FDE000" stroke="#240B7A" stroke-width="3.2" stroke-linejoin="round" />
+                  <rect x="33" y="128" width="48" height="9" rx="4" fill="#F5532C" stroke="#240B7A" stroke-width="2.5" />
+
+                  <!-- Cabeza y carita -->
+                  <circle cx="57" cy="60" r="26" fill="#F6B98E" stroke="#240B7A" stroke-width="3.2" />
+                  <!-- Cabello y cinta -->
+                  <path d="M31 56C33 34 81 34 83 56C72 46 42 46 31 56Z" fill="#240B7A" />
+                  <path d="M34 45C46 37 68 37 80 45" stroke="#F5532C" stroke-width="5" stroke-linecap="round" fill="none" />
+                  <!-- Ojos y sonrisa -->
+                  <circle cx="48" cy="60" r="3.2" fill="#240B7A" />
+                  <circle cx="66" cy="60" r="3.2" fill="#240B7A" />
+                  <circle cx="42" cy="66" r="4" fill="#F5532C" opacity="0.45" />
+                  <circle cx="72" cy="66" r="4" fill="#F5532C" opacity="0.45" />
+                  <path d="M48 70C53 76 61 76 66 70" stroke="#240B7A" stroke-width="3" stroke-linecap="round" fill="none" />
+                </g>
+
+                <!-- NIÑO BAILANDO (derecha) con sombrero de saó y pañuelo -->
+                <g transform="translate(242, 74)">
+                  <!-- Pañuelo en mano derecha levantada -->
+                  <path d="M108 80C126 62 128 38 106 42C94 44 92 62 100 76Z" fill="#FFFDF4" stroke="#240B7A" stroke-width="3" stroke-linejoin="round" />
+                  <!-- Brazo derecho levantado -->
+                  <path d="M84 118C98 106 106 94 106 82" stroke="#F6B98E" stroke-width="11" stroke-linecap="round" fill="none" />
+                  <!-- Brazo izquierdo en cintura/baile -->
+                  <path d="M38 118C22 128 20 144 32 152" stroke="#F6B98E" stroke-width="11" stroke-linecap="round" fill="none" />
+
+                  <!-- Piernas y pantalón -->
+                  <path d="M42 156L34 218L52 220L58 174L68 220L86 218L78 156Z" fill="#FFFDF4" stroke="#240B7A" stroke-width="3.2" stroke-linejoin="round" />
+                  <!-- Zapatos -->
+                  <ellipse cx="42" cy="224" rx="12" ry="6" fill="#240B7A" />
+                  <ellipse cx="78" cy="224" rx="12" ry="6" fill="#240B7A" />
+
+                  <!-- Camisa blanca con chaleco/faja típica -->
+                  <path d="M36 104C36 96 84 96 84 104L86 160L34 160Z" fill="#FFFDF4" stroke="#240B7A" stroke-width="3.2" stroke-linejoin="round" />
+                  <!-- Chaleco abierto naranja -->
+                  <path d="M38 102L54 102L50 152L36 152Z" fill="#F5532C" stroke="#240B7A" stroke-width="2.5" stroke-linejoin="round" />
+                  <path d="M82 102L66 102L70 152L84 152Z" fill="#F5532C" stroke="#240B7A" stroke-width="2.5" stroke-linejoin="round" />
+                  <!-- Faja -->
+                  <rect x="34" y="148" width="52" height="12" rx="4" fill="#FDE000" stroke="#240B7A" stroke-width="2.6" />
+                  <path d="M44 154H76" stroke="#F5532C" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round" />
+
+                  <!-- Cabeza -->
+                  <circle cx="60" cy="70" r="25" fill="#F6B98E" stroke="#240B7A" stroke-width="3.2" />
+                  <circle cx="51" cy="72" r="3.2" fill="#240B7A" />
+                  <circle cx="69" cy="72" r="3.2" fill="#240B7A" />
+                  <circle cx="45" cy="78" r="4" fill="#F5532C" opacity="0.45" />
+                  <circle cx="75" cy="78" r="4" fill="#F5532C" opacity="0.45" />
+                  <path d="M51 82C56 88 64 88 69 82" stroke="#240B7A" stroke-width="3" stroke-linecap="round" fill="none" />
+
+                  <!-- Sombrero de saó -->
+                  <path d="M36 48C40 24 80 24 84 48Z" fill="#FDE000" stroke="#240B7A" stroke-width="3.2" stroke-linejoin="round" />
+                  <rect x="37" y="42" width="46" height="8" rx="3" fill="#F5532C" stroke="#240B7A" stroke-width="2.4" />
+                  <ellipse cx="60" cy="50" rx="44" ry="9" fill="#FDE000" stroke="#240B7A" stroke-width="3.2" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Explorador interactivo de ritmos -->
+    <section class="section section-cream" id="bailes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Cultura Viva</span>
+          <h2 class="section-title">Descubre Nuestros Bailes</h2>
+          <p class="section-lead">
+            Elige un ritmo para conocer su región de origen, su vestimenta tradicional y un dato curioso.
+          </p>
+        </div>
+
+        <div class="rhythm-tabs" role="tablist" aria-label="Selector de ritmos bolivianos">
+          <button
+            type="button"
+            class="rhythm-tab is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="rhythmPanel"
+            data-dance="taquirari"
+          >
+            Taquirari del Oriente
+          </button>
+          <button
+            type="button"
+            class="rhythm-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="rhythmPanel"
+            data-dance="cueca"
+          >
+            Cueca Boliviana
+          </button>
+          <button
+            type="button"
+            class="rhythm-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="rhythmPanel"
+            data-dance="carnavalito"
+          >
+            Carnavalito
+          </button>
+        </div>
+
+        <div class="rhythm-panel sticker-card" id="rhythmPanel" role="tabpanel" aria-live="polite">
+          <div class="rhythm-visual-col">
+            <div class="rhythm-meta-badges">
+              <span class="meta-badge meta-badge-yellow" id="danceBadgeRegion">Oriente Boliviano</span>
+              <span class="meta-badge meta-badge-peach" id="danceBadgeCompass">Compás alegre 2/4</span>
+            </div>
+            <div class="rhythm-illustration-box" id="danceIllustration">
+              <!-- SVG dinámico desde script.js -->
+            </div>
+          </div>
+
+          <div class="rhythm-info-col">
+            <h3 class="rhythm-name" id="danceTitle">Taquirari del Oriente</h3>
+
+            <div class="rhythm-detail-block">
+              <h4 class="detail-heading">Origen y alegría</h4>
+              <p id="danceOrigin">
+                Nacido en las tierras bajas y el oriente boliviano, su ritmo ágil y saltado celebra la música festiva, la naturaleza y el encuentro comunitario.
+              </p>
+            </div>
+
+            <div class="rhythm-detail-block">
+              <h4 class="detail-heading">Vestimenta típica</h4>
+              <p id="danceCostume">
+                Se caracteriza por prendas frescas y coloridas: tipoy o falda amplia con flores y trenzas en las mujeres, y camisa blanca, pantalón claro y sombrero de saó en los varones.
+              </p>
+            </div>
+
+            <div class="curiosity-box">
+              <span class="curiosity-label">¿Sabías qué?</span>
+              <p id="danceFact">
+                Su nombre se asocia con la palabra «takirari», vinculada a la flecha, y sus pasos ligeros invitan a desplazarse en pareja y en grupo con mucha sonrisa.
+              </p>
+            </div>
+
+            <div class="rhythm-action">
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="danceSelectBtn"
+                data-select-dance="Taquirari del Oriente"
+              >
+                Probar Taquirari del Oriente en clase gratis →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Horarios, grupos y mensualidad -->
+    <section class="section section-pastel-yellow" id="horarios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Clases Lun, Mié y Vie</span>
+          <h2 class="section-title">Horarios y Tarifas</h2>
+          <p class="section-lead">
+            Horarios pensados para que cada alumno aprenda cómodo, con la primera clase gratuita para conocernos.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="sticker-card schedule-card">
+            <div class="card-badge card-badge-yellow">Grupo Niños</div>
+            <h3 class="card-title">Horario Niños</h3>
+            <p class="schedule-time">17:00 hrs</p>
+            <p class="schedule-days">Lunes, Miércoles y Viernes</p>
+            <p class="card-copy">
+              Clases dinámicas y alegres para descubrir la música y los primeros pasos del folklore boliviano.
+            </p>
+            <button
+              type="button"
+              class="btn btn-secondary btn-full select-group-btn"
+              data-group="Niños (17:00 hrs)"
+            >
+              Elegir Grupo Niños (17:00)
+            </button>
+          </article>
+
+          <article class="sticker-card schedule-card">
+            <div class="card-badge card-badge-peach">Grupo Adultos</div>
+            <h3 class="card-title">Horario Adultos</h3>
+            <p class="schedule-time">19:00 hrs</p>
+            <p class="schedule-days">Lunes, Miércoles y Viernes</p>
+            <p class="card-copy">
+              Sesiones llenas de energía y técnica cercana para jóvenes y adultos que quieran bailar y compartir.
+            </p>
+            <button
+              type="button"
+              class="btn btn-secondary btn-full select-group-btn"
+              data-group="Adultos (19:00 hrs)"
+            >
+              Elegir Grupo Adultos (19:00)
+            </button>
+          </article>
+
+          <article class="sticker-card schedule-card schedule-card-featured">
+            <div class="card-badge card-badge-orange">Tarifa Única</div>
+            <h3 class="card-title">Mensualidad</h3>
+            <p class="schedule-time price-highlight">Bs 150 <span>/ mes</span></p>
+            <p class="schedule-days">Incluye 1ª Clase Gratis</p>
+            <p class="card-copy">
+              Ven a probar tu primera clase sin costo antes de inscribirte al mes completo en tu horario preferido.
+            </p>
+            <a href="#inscripcion" class="btn btn-primary btn-full">
+              ¡Reservar Clase Gratis!
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Nuestros maestros -->
+    <section class="section section-cream" id="maestros">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Acompañamiento Cercano</span>
+          <h2 class="section-title">Nuestros Maestros</h2>
+          <p class="section-lead">
+            Un equipo formado en agrupaciones locales que enseña con calidez, respeto cultural y entusiasmo.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="sticker-card info-card">
+            <div class="icon-sticker icon-sticker-yellow" aria-hidden="true">🎶</div>
+            <h3 class="card-title">Formación en Agrupaciones Locales</h3>
+            <p class="card-copy">
+              Nuestros maestros crecieron bailando en agrupaciones locales, manteniendo vivos los pasos y la esencia de cada danza boliviana.
+            </p>
+          </article>
+
+          <article class="sticker-card info-card">
+            <div class="icon-sticker icon-sticker-peach" aria-hidden="true">🤝</div>
+            <h3 class="card-title">Trato Alegre y Familiar</h3>
+            <p class="card-copy">
+              Acompañan cada clase con paciencia y cercanía para que niños, jóvenes y adultos disfruten sin presiones desde el primer día.
+            </p>
+          </article>
+
+          <article class="sticker-card info-card">
+            <div class="icon-sticker icon-sticker-yellow" aria-hidden="true">🌟</div>
+            <h3 class="card-title">Aprendizaje Paso a Paso</h3>
+            <p class="card-copy">
+              Cada sesión combina juego, ritmo y postura para aprender taquirari, cueca y carnavalito de forma clara y divertida.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Festivales y Carnaval -->
+    <section class="section section-orange" id="carnaval">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-eyebrow eyebrow-light">Escenario y Alegría</span>
+          <h2 class="section-title title-light">Festivales y Carnaval</h2>
+          <p class="section-lead lead-light">
+            Lo aprendido en clase cobra vida compartiendo la danza en escenarios, festivales y celebraciones de Carnaval.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="sticker-card festival-card">
+            <div class="icon-sticker icon-sticker-orange" aria-hidden="true">🎭</div>
+            <h3 class="card-title">Participación en Carnaval</h3>
+            <p class="card-copy">
+              Preparamos coreografías alegres para que nuestros grupos vivan la música, el color y la energía del Carnaval en comunidad.
+            </p>
+          </article>
+
+          <article class="sticker-card festival-card">
+            <div class="icon-sticker icon-sticker-yellow" aria-hidden="true">💃</div>
+            <h3 class="card-title">Festivales Folklóricos</h3>
+            <p class="card-copy">
+              Participamos en festivales donde niños y adultos muestran con orgullo los ritmos tradicionales aprendidos durante el año.
+            </p>
+          </article>
+
+          <article class="sticker-card festival-card">
+            <div class="icon-sticker icon-sticker-peach" aria-hidden="true">👨‍👩‍👧‍👦</div>
+            <h3 class="card-title">Presentaciones en Familia</h3>
+            <p class="card-copy">
+              Creamos espacios cercanos para que madres, padres y amigos aplaudan cada avance en un ambiente festivo y respetuoso.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Formulario de inscripción -->
+    <section class="section section-pastel-peach" id="inscripcion">
+      <div class="container">
+        <div class="enrollment-wrapper">
+          <div class="enrollment-intro">
+            <span class="section-eyebrow">1ª Clase de Prueba Gratuita</span>
+            <h2 class="section-title">¡Reserva tu Clase Gratis!</h2>
+            <p class="section-lead">
+              Elige tu horario (Niños 17:00 o Adultos 19:00) y tu baile favorito para probar la experiencia de Raíces en Movimiento.
+            </p>
+            <ul class="enrollment-highlights">
+              <li>✅ Clases los Lunes, Miércoles y Viernes</li>
+              <li>✅ Niños a las 17:00 hrs · Adultos a las 19:00 hrs</li>
+              <li>✅ Mensualidad Bs 150 / mes (1ª clase sin costo)</li>
+            </ul>
+          </div>
+
+          <div class="sticker-card form-card" id="formCard">
+            <div class="confetti-layer" id="confettiContainer" aria-hidden="true"></div>
+
+            <form id="enrollmentForm" novalidate>
+              <div class="form-group">
+                <span class="form-label">1. Elige tu grupo y horario *</span>
+                <div class="pill-options pill-options-2">
+                  <label class="pill-option">
+                    <input type="radio" name="group" value="Niños (17:00 hrs)" checked />
+                    <span>Niños — 17:00 hrs</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="group" value="Adultos (19:00 hrs)" />
+                    <span>Adultos — 19:00 hrs</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">2. Baile favorito *</span>
+                <div class="pill-options pill-options-3">
+                  <label class="pill-option">
+                    <input type="radio" name="dance" value="Taquirari del Oriente" checked />
+                    <span>Taquirari</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="dance" value="Cueca Boliviana" />
+                    <span>Cueca Boliviana</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="dance" value="Carnavalito" />
+                    <span>Carnavalito</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="studentName">3. Nombre del alumno o padre/madre *</label>
+                <input
+                  type="text"
+                  id="studentName"
+                  name="studentName"
+                  class="form-input"
+                  placeholder="Nombre del alumno o responsable"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="whatsapp">4. Número de WhatsApp *</label>
+                <input
+                  type="tel"
+                  id="whatsapp"
+                  name="whatsapp"
+                  class="form-input"
+                  placeholder="Ej. 70000000"
+                  required
+                />
+              </div>
+
+              <p class="form-error" id="formError" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                ¡Reservar mi Clase de Prueba Gratis!
+              </button>
+
+              <p class="form-demo-note">
+                Vista de demostración: al enviar verás una confirmación visual de prueba (no envía datos a ningún servidor externo).
+              </p>
+            </form>
+
+            <!-- Pantalla de confirmación visual de prueba -->
+            <div class="confirmation-view" id="confirmationCard" hidden>
+              <div class="confirm-badge">Confirmación visual de prueba</div>
+              <h3 class="confirm-title">¡Qué alegría verte bailar, <span id="confirmName"></span>!</h3>
+              <p class="confirm-text">
+                Preparamos esta vista previa de tu reserva de prueba sin envío real a servidor:
+              </p>
+              <div class="confirm-summary">
+                <div><strong>Grupo y horario:</strong> <span id="confirmGroup"></span></div>
+                <div><strong>Baile elegido:</strong> <span id="confirmDance"></span></div>
+                <div><strong>Días y tarifa:</strong> Lun, Mié y Vie · 1ª Clase Gratis (Bs 150 / mes)</div>
+              </div>
+              <button type="button" class="btn btn-secondary btn-full" id="resetFormBtn">
+                Probar con otro alumno
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer con datos clave -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong class="footer-title">Raíces en Movimiento</strong>
+        <p>Escuela de Baile Folklórico Boliviano · Niños, Jóvenes y Adultos</p>
+      </div>
+
+      <div class="footer-facts">
+        <span>📅 Lun, Mié y Vie</span>
+        <span>🕔 Niños 17:00 hrs · Adultos 19:00 hrs</span>
+        <span>💛 Bs 150 / mes · 1ª Clase Gratis</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#bailes">Nuestros Bailes</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#maestros">Maestros</a>
+        <a href="#carnaval">Carnaval</a>
+        <a href="#inscripcion">Inscripción</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
